@@ -1,0 +1,194 @@
+{
+ "status": "final_step1",
+ "stage": "동결 1단계 확정(지침 50 ③): 수식·계수·판정 규칙. 채점 노트북 SHA는 2단계에서 추가하고 step1_formula_part_sha256 일치를 확인",
+ "created_at_kst": "2026-11-08 23:5x (정확한 초 미기록)",
+ "formula_name": "후보 A (⑤ '새 1등 40')",
+ "formula_candidate_name": "V6j 해소다수 0.5·가점×비감소승수(κ⁺ 0.5·ρ pdf·되돌림 끔)·소수불만 감점 없음·감점 쪽 같은 모양 대칭·1·2·3건 이상 축소",
+ "formula_params_json": {
+  "lam_mult": 1.0,
+  "mufix": "case",
+  "v6": {
+   "kep": {
+    "maj": true
+   },
+   "rep": {
+    "minneg0": true,
+    "mtheta": "1/2",
+    "s8k": 0.5,
+    "s8nrev": false,
+    "s8rho": "pdf"
+   },
+   "res": {
+    "f1": 0.5,
+    "f2": 0.625,
+    "f3": 0.75,
+    "majc": true,
+    "qth": "1/2",
+    "s8k": 0.5,
+    "s8nrev": false,
+    "s8rho": "pdf"
+   }
+  }
+ },
+ "formula_columns_from_s1_q91_candidates": {
+  "계열": "v6j 조합(단일)",
+  "출처": "v6j 새 조합 (시간 규칙 고침 적용)",
+  "고침": "고침 없음",
+  "해소 다수 기준 θ": "0.5",
+  "가점 크기 모양": "S8",
+  "모양 값(γ·s)": "κ⁺0.5",
+  "가점 크기(모양·값)": "가점×비감소승수(κ⁺ 0.5·ρ pdf·되돌림 끔)",
+  "소수 불만 처리": "C0",
+  "감점 쪽(PD)": "PD1",
+  "1·2건 축소": "E2",
+  "S8 κ⁺": "0.5",
+  "S8 되돌림": "끔(PDF p36 식 그대로)",
+  "S8 ρ 정의": "ρ = n⁺/(n⁺+n⁻)(언급자 기준), μ⁺ = (v7, 연구자 22:51) 같은 사례·같은 측면 Σn⁺/(Σn⁺+Σn⁻)(그 사례 무작위 풀 후보의 t 이전 창), 사례 안에 없으면 s = 1(건수 방식), N_d < m⁺(사전 강도)이면 s = 1(Claude 설계 선택, M17 §30-4 (b) — 켬·끔 두 판)",
+  "S7·S8 출처": "PDF p36 14-3 (B)(비감소 승수 — 같은 비율에서 리뷰가 늘어도 가점이 줄지 않음)",
+  "시간 규칙 고침": "적용",
+  "원칙 점검 결과(요약)": "모두 지킴",
+  "같은 수식으로 묶인 이름": "V6j 해소다수 0.5·가점×비감소승수(κ⁺ 0.5·ρ pdf·되돌림 끔)·소수불만 감점 없음·감점 쪽 대칭+결함재현 기준 θ·1·2·3건 이상 축소"
+ },
+ "formula_source": {
+  "coefficients": "weekly_results_recheck_v6j_s1_v4_20261105.xlsx(9f08967ed31b3e7a) 탭 q91_candidates, 후보 열 = 위 이름(1행)",
+  "cross_check": "weekly_results_recheck_v6j_s4_report_v4_20261105.xlsx(33fc327e36c08946) 탭 q91_candidates: 5,442행 중 해당 후보 1행, s1과 29개 열 모두 같음(다른 열 0). 탭 q86_top_groups: 합친·sub·④ 값마다·규칙 다 묶음 순위 1(55개)에 이 후보 포함 + 합친·boot·④ 값마다·규칙 다 1등 단독(q86_recommend 7행). q86_top_groups에는 계수 열이 없고 후보 이름만 있어 이름 일치로 대조함",
+  "base_constants": "기존 동결 v3(docs/freeze_v3_symptom_final_20261025.json, 6a7d2b0fa680cb85)의 theta·lambda·start_values·fixed 등을 그대로 기반으로 쓰고 위 params가 그 위에 변형을 얹음(lam_mult 1.0, mufix case)"
+ },
+ "base_v3": {
+  "theta": {
+   "mult": 2.0,
+   "cap": 2.0,
+   "kappa": 2.0,
+   "rform": "smooth",
+   "eta": 2.0,
+   "ps": "k1",
+   "sev": "1.1/1/0.9"
+  },
+  "lambda": {
+   "random|POP": 0.1,
+   "random|RAT": 1.0,
+   "random|RB2": 0.1,
+   "random|RBF": 0.1,
+   "strat|POP": 2.0,
+   "strat|RAT": 2.0,
+   "strat|RB2": 2.0,
+   "strat|RBF": 2.0
+  },
+  "start_values": {
+   "b_res0": 2.4886281932982977,
+   "b_s0": 1.1503553980271264,
+   "g_gp0": 0.5751776990135632,
+   "b_cmp0_by_rate(기록만)": 6.287075412370569,
+   "b_cmp0": 1.819491795662712,
+   "kappa0": 4.230667928607106,
+   "cmp_pos": 0.5,
+   "g_gp0_by_rate(기록만)": 1.1916467096061139,
+   "gp_positioned": true,
+   "gp_pos": 0.5
+  },
+  "start_props": {
+   "p0": 0.981467016247351,
+   "p_res": 0.006765201325870782,
+   "p_cmp": 3.3961854045536053e-06,
+   "p_kept": 0.09833083018914002,
+   "p_gp": 0.0905366723972926,
+   "pairs_sym": 294448,
+   "pairs_str": 327588,
+   "reviews": 230923,
+   "n_res": 1992,
+   "n_cmp": 1,
+   "n_kept": 32212,
+   "n_gp": 20907
+  },
+  "cmp_position": 0.5,
+  "gp_position": 0.5,
+  "P0": 537.2508003269228,
+  "Ps_floor": 110.64183833938637,
+  "Ks": 3.9112083532922295,
+  "str_mode": "ratio",
+  "str_share": 0.5,
+  "def_mode": "majority",
+  "def_share": 0.5,
+  "min_combos": 6,
+  "DMAX": 5,
+  "KMAX": 3,
+  "mu_T": 300.0,
+  "mu_split_rho": 0.7,
+  "fixed": {
+   "OMEGA": 1.0,
+   "L0": 0.4,
+   "EPS": 0.0001,
+   "GP_CAP": 0.25,
+   "KAPPA_RATIO": 1.7
+  }
+ },
+ "base_v3_sha256_prefix16": "6a7d2b0fa680cb85",
+ "judge_tool": {
+  "model": "claude-haiku-5-5",
+  "thinking": "off",
+  "temperature": "not set",
+  "window": "최근 50(D31)",
+  "prompt_hash": {
+   "k_prompt_hash": "372eb18700ffddce",
+   "kv_prompt_hash": "bc1721e272434ec1",
+   "j_prompt_hash": "b307eeac763930a1",
+   "v_prompt_hash": "0a4a9f9925a90ebf",
+   "ks_prompt_hash": "19764d5af17725ff",
+   "strict_prompt_hash": "bb42bc6ce6a832fc"
+  },
+  "main_score_round": "회차 1 판정"
+ },
+ "hypotheses": {
+  "H1": "결함재현 내림",
+  "H2": "다수 해소 상품 HR@10 (주 지표)",
+  "H3": "1~3점 결함재현 내림"
+ },
+ "test": {
+  "method": "고객 단위 부호 뒤집기 무작위화",
+  "repeats": 20000,
+  "seed": 42,
+  "sided": "양측",
+  "alpha": 0.05,
+  "holm_family": [
+   "RB2",
+   "RBF"
+  ]
+ },
+ "n_cases_3rd": {
+  "total": 230,
+  "H1": 60,
+  "H2": 70,
+  "H3_cap": 100,
+  "population": 245398,
+  "fourth_round": "없음"
+ },
+ "decision_rules_text": "130 v11 2of3 §6 및 §3·§4 원문을 따름 — 이 파일에 문장으로 다시 쓰지 않음(원문 복사 시 오타 방지). 1단계 확정 시 130 v11 문서 SHA 목록으로 대체 참조",
+ "doc_sha256_prefix16": {
+  "130_v11_1of3": "4ed6f33e6035b78c",
+  "130_v11_2of3": "b3b5e9040a2fc7b8",
+  "130_v11_3of3": "c39105245217a7fe",
+  "130_v11_정정추가1": "fbc70833346d972b",
+  "130_v11_정정추가2": "b7c21c9be9b312d3",
+  "130_v11_정정추가4": "89ed41c6feb0159f",
+  "130_v11_정정추가5": "32e74d7efa54ce12",
+  "130_v11_정정추가6": "3db4adf3fdee5201",
+  "130_v11_정정추가7": "d05a7f1c3527a2be",
+  "130_v11_정정추가8": "01fe25a00939e01c"
+ },
+ "comparison_baseline": "기존 동결 v3(시간 규칙 고친 판) + 원래 판 나란히, 누수 점검 함께",
+ "leak_rule": "점수 함수는 정답 CC를 받지 않고 후보 전체에 같은 수식, t 이전 정보만 사용(지침 4)",
+ "stage2_pending": {
+  "scoring_notebook_sha256": null,
+  "step1_formula_part_hash_must_match": true
+ },
+ "step1_formula_part_sha256": "22ba03be736756be8ed236a556c82aaf77e7462860c71c93b66fa4a167c75b59",
+ "finalized_at_kst": "2026-11-08 23:5x (연구자 확정 지시 23:53)",
+ "approved_by_researcher": "(가) 이대로 확정 — 연구자 11/08 23:53",
+ "doc_sha256_source": "정정추가1·3of3·정정추가8: 프로젝트 본문을 파일로 옮겨 계산(3of3 재현 c39105245217a7fe로 방법 검증, 정정추가8은 225 표 [W]). 나머지는 225 표의 이전 창 값 [L]. 정정추가3은 되돌려 삭제되어 목록에 없음",
+ "g_n_D1": {
+  "meaning": "D1(58 D1, 연구자 10/24 08:40) = 결합 순서 제약: 결함해소만 > 무언급만 > 결함해소+결함재현 > 결함재현만 (순서①), 결함해소+장점 유지 > … > 결함해소+장점 깨짐 (순서②)",
+  "status": "별도 줄 미확인 + 간접 확인",
+  "reason": "v6i v2 q91_principles에 D1 전용 줄은 없음. 후보 A는 ④ q93_krows(v6j)에서 층화 풀 개발셋·2차 테스트 × RB2·RBF 4가지 경우 모두 D1 부등식 위반 증상 행 0(비교 가능 4,987·3,335행), 순서① 위반 0, 순서② 위반 0. 무작위 풀은 D1 열이 비어 있음(미계산). D1은 순서 제약이며 계수·판정 규칙을 바꾸지 않음",
+  "source": "weekly_results_recheck_v6j_s4_report_v4_20261105.xlsx(33fc327e36c08946) q93_krows·q93_run_info"
+ }
+}
